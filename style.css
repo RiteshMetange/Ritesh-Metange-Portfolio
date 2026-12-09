@@ -391,7 +391,7 @@ a:focus-visible,
 .card-timeline {
   margin-top: 12px;
   position: relative;
-  --timeline-label-width: clamp(76px, 25vw, 110px);
+  --timeline-label-width: 110px;
   padding-left: calc(var(--timeline-label-width) + 20px);
 }
 
@@ -425,7 +425,7 @@ a:focus-visible,
   left: calc(-1 * var(--timeline-label-width) - 20px);
   top: 1px;
   width: var(--timeline-label-width);
-  overflow-wrap: anywhere;
+  white-space: pre-line;
   font-size: 11px;
   font-weight: 600;
   color: #363739ce;
