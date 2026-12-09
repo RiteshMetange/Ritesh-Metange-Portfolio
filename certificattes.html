@@ -1,18 +1,21 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Certificate gallery for Ritesh Metange.">
     <title>The Gallery of Ritesh</title>
     <link rel="stylesheet" href="style22.css">
 </head>
 <body>
-    <div class="museum-hall">
+    <main class="museum-hall">
         <h1>The Gallery of Ritesh</h1>
         <div id="gallery-wall" class="gallery-wall"></div>
+    </main>
+    <div id="image-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Certificate image" tabindex="-1">
+        <button class="close-modal" type="button" aria-label="Close certificate image">&times;</button>
+        <img class="modal-content" id="zoomed-image" alt="Expanded certificate">
     </div>
-    <div id="image-modal" class="modal">
-    <span class="close-modal">&times;</span>
-    <img class="modal-content" id="zoomed-image">
-</div>
     <script src="script22.js"></script>
 </body>
 </html>
